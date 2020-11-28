@@ -1,8 +1,8 @@
 欢迎来到-8x成人视频！
 
-永久地址：https://8xshipin.com
+永久地址：https://www.8xshipin.cyou/
 
-最新发布页：https://8xshipin.com
+最新发布页：https://www.8xshipin.cyou/
 
 （发送任意邮件自动回复8x视频最新地址）：8xshipin@gmail.com
 
